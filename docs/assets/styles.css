@@ -330,7 +330,18 @@ html[data-theme="light"] .primary { color: #fff; }
   font: 10px/1 var(--mono); background: var(--panel-3); color: var(--muted);
   padding: 2px 4px; border-radius: 2px;
 }
-.board-actions { position: absolute; right: 14px; margin-top: 7px; transform: translateY(-33px); }
+.tabs .tab-action {
+  margin-left: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 4px 8px;
+  font-size: 11px;
+  color: var(--muted);
+  background: transparent;
+  align-self: center;
+}
+.tabs .tab-action:hover:not(:disabled) { color: var(--text); border-color: var(--line-2); }
+.tabs .tab-action:disabled { opacity: 0.4; }
 
 .tab-body { flex: 1; min-height: 0; overflow: auto; }
 
