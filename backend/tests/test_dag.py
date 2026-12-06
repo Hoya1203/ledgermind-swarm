@@ -6,7 +6,6 @@ import threading
 import time
 
 import pytest
-
 from app.orchestrator.dag import DAG, DAGError, Node, execute
 
 

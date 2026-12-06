@@ -5,9 +5,7 @@ from __future__ import annotations
 from datetime import datetime, timezone
 from pathlib import Path
 
-import pytest
-
-from app.audit.chain import AuditChain, GENESIS, merkle_root, sha256_hex, verify_records
+from app.audit.chain import GENESIS, AuditChain, merkle_root, sha256_hex, verify_records
 from app.core.clock import Clock
 
 

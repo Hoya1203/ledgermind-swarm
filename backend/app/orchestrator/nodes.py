@@ -32,8 +32,8 @@ from app.domain.models import (
     Disposition,
     Finding,
     LLMSection,
-    Severity,
     Settlement,
+    Severity,
     StageName,
 )
 from app.orchestrator.context import PipelineContext
@@ -617,9 +617,9 @@ def node_settle(ctx: PipelineContext) -> dict:
         )
         try:
             outcome = call_with_retry(
-                lambda: ctx.bank.submit(instruction),
+                lambda instruction=instruction: ctx.bank.submit(instruction),
                 RetryPolicy(attempts=2, base_delay=0.01, max_delay=0.05, jitter=0.0),
-                on_retry=lambda attempt, exc, delay: ctx.emit_event(
+                on_retry=lambda attempt, exc, delay, txn=txn: ctx.emit_event(
                     "settlement.retry",
                     StageName.SETTLEMENT.value,
                     f"Transient rail error on {txn.reference} (attempt {attempt}): {exc}",

@@ -2,10 +2,7 @@
 
 from datetime import datetime, timezone
 
-import pytest
-
 from app.core.clock import Clock
-from app.domain.models import Currency
 from app.domain.policy import DEFAULT_POLICY, Policy
 from app.llm.base import LLMResponse
 

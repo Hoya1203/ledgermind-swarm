@@ -108,7 +108,7 @@ def main() -> int:
                 "dispositions differ: "
                 + ", ".join(
                     f"{a[0][-6:]} {a[1]}≠{b[1]}"
-                    for a, b in zip(actual["decisions"], want["decisions"])
+                    for a, b in zip(actual["decisions"], want["decisions"], strict=False)
                     if a[1] != b[1]
                 )
             )

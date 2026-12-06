@@ -12,7 +12,6 @@ from datetime import datetime
 from app.core.errors import InvalidTransition
 from app.domain.models import RunStatus, StageName
 
-
 ALLOWED_TRANSITIONS: dict[RunStatus, set[RunStatus]] = {
     RunStatus.QUEUED: {RunStatus.RUNNING, RunStatus.FAILED},
     RunStatus.RUNNING: {RunStatus.COMPLETED, RunStatus.PARTIAL, RunStatus.FAILED},

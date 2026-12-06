@@ -6,7 +6,6 @@ from datetime import date
 from decimal import Decimal
 
 import pytest
-
 from app.agents.parsing import (
     detect_format,
     fold,

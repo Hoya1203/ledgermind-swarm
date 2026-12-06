@@ -1,0 +1,10 @@
+line-length = 100
+target-version = "py311"
+
+[lint]
+select = ["E4", "E7", "E9", "F", "B", "I"]
+ignore = ["B008"]
+
+[lint.per-file-ignores]
+"scripts/make_demo_video.py" = ["B023"]
+"backend/tests/*" = ["B011"]

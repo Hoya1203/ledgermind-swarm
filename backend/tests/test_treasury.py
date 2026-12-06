@@ -6,7 +6,6 @@ from datetime import date
 from decimal import Decimal
 
 import pytest
-
 from app.agents.treasury_agent import TreasuryAgent, risk_score
 from app.core.money import convert_to_base, to_minor
 from app.domain.models import (

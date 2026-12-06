@@ -4,8 +4,6 @@ from __future__ import annotations
 
 from datetime import date
 
-import pytest
-
 from app.agents.rules import (
     RuleContext,
     rule_amount_outlier,
@@ -43,7 +41,7 @@ def make_txn(
     minor = to_minor(__import__("decimal").Decimal(str(amount)), currency)
     rate = RATES[currency]
     key = name.lower().split()[0] + " " + name.lower().split()[-1] if name else "unknown"
-    from app.agents.parsing import normalize_counterparty, match_entity
+    from app.agents.parsing import match_entity, normalize_counterparty
 
     key = normalize_counterparty(name)
     resolved = entity_id if entity_id is not None else match_entity(key, DEFAULT_POLICY)[0]

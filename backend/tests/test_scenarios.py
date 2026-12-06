@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import pytest
-
 from app.domain.models import Disposition
 from app.domain.scenarios import load_scenarios
 from app.orchestrator.engine import RunRequest, SwarmEngine

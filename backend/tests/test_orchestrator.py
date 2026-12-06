@@ -5,13 +5,11 @@ from __future__ import annotations
 from datetime import datetime, timezone
 
 import pytest
-
 from app.core.errors import InvalidTransition
 from app.domain.models import Disposition, RunStatus
-from app.domain.scenarios import load_scenarios
+from app.execution.adapters import SandboxBank
 from app.orchestrator.engine import RunRequest, SwarmEngine
 from app.orchestrator.state import RunStateMachine
-from app.execution.adapters import SandboxBank
 
 
 def test_full_run_completes_with_all_stages():

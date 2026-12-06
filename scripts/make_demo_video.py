@@ -18,11 +18,10 @@ the video still describes exactly what the software produces.
 from __future__ import annotations
 
 import argparse
-import json
 import shutil
 import subprocess
 import sys
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
@@ -59,10 +58,20 @@ def font(path: str, size: int) -> ImageFont.FreeTypeFont:
         return ImageFont.truetype(FONT_SANS, size)
 
 
-SANS = lambda s: font(FONT_SANS, s)
-SANS_B = lambda s: font(FONT_SANS_B, s)
-MONO = lambda s: font(FONT_MONO, s)
-MONO_B = lambda s: font(FONT_MONO_B, s)
+def SANS(size: int) -> ImageFont.FreeTypeFont:
+    return font(FONT_SANS, size)
+
+
+def SANS_B(size: int) -> ImageFont.FreeTypeFont:
+    return font(FONT_SANS_B, size)
+
+
+def MONO(size: int) -> ImageFont.FreeTypeFont:
+    return font(FONT_MONO, size)
+
+
+def MONO_B(size: int) -> ImageFont.FreeTypeFont:
+    return font(FONT_MONO_B, size)
 
 
 def canvas() -> tuple[Image.Image, ImageDraw.ImageDraw]:

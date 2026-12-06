@@ -9,11 +9,11 @@ from typing import Any
 import httpx
 
 from app.llm.base import (
+    STAGE_SCHEMAS,
+    STAGE_SYSTEM_PROMPTS,
     LLMResponse,
     ProviderCallError,
     ProviderTimeout,
-    STAGE_SCHEMAS,
-    STAGE_SYSTEM_PROMPTS,
 )
 
 

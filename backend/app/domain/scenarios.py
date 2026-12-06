@@ -17,7 +17,7 @@ from pathlib import Path
 from app.agents.parsing import normalize_counterparty
 from app.core.money import convert_to_base, to_minor
 from app.domain.models import Direction, NormalizedTxn, RawDocument
-from app.domain.policy import Policy, DEFAULT_POLICY
+from app.domain.policy import DEFAULT_POLICY, Policy
 
 SCENARIO_DIR = Path(__file__).resolve().parents[3] / "data" / "scenarios"
 

@@ -5,7 +5,6 @@ from __future__ import annotations
 from datetime import date
 
 import pytest
-
 from app.agents.parser_agent import ParserAgent
 from app.core.money import format_money
 from app.domain.models import Direction, RawDocument

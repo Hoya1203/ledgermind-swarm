@@ -5,7 +5,6 @@ from __future__ import annotations
 from datetime import date
 
 import pytest
-
 from app.core.errors import TransientSettlementError
 from app.execution.adapters import (
     CaptureTransport,
@@ -35,7 +34,6 @@ def test_same_instruction_is_never_paid_twice():
 
 
 def test_different_value_date_creates_new_idempotency_key():
-    bank = SandboxBank({"KRW": 1_000_000})
     a = SandboxBank.build_instruction("t", 100_000, "KRW", "x", date(2026, 12, 7))
     b = SandboxBank.build_instruction("t", 100_000, "KRW", "x", date(2026, 12, 8))
     assert a.idempotency_key != b.idempotency_key

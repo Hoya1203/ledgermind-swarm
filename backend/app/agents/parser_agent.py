@@ -190,7 +190,7 @@ class ParserAgent:
         records: list[dict[str, Any]] = []
         for line in lines[1:]:
             cells = [c.strip().strip('"') for c in line.split(",")]
-            record = dict(zip(header, cells))
+            record = dict(zip(header, cells, strict=False))
             fields: dict[str, Any] = {"native_format": "csv"}
             for canonical, aliases in FIELD_ALIASES.items():
                 for alias in aliases:
