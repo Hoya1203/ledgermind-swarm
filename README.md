@@ -157,6 +157,12 @@ $ python3 -m pytest
 | **Real-world utility (25%)** | Real payables batch: duplicate re-submission, sanctions hit, new vendor above limit, structuring pattern, OCR document with no beneficiary, weekend value date, FX shortfall, funding gap |
 | **Execution & demo clarity (15%)** | Static, keyless live demo with streaming event log, per-item policy path, live chain verification and tamper demo; 60-second walkthrough video; this README |
 
+## Deeper design notes
+
+[ARCHITECTURE.md](ARCHITECTURE.md) covers the trust model, the agent contracts,
+the disposition ladder as a total function, the failure taxonomy, determinism
+guarantees, the audit record format, and the non-goals.
+
 ## Design decisions worth defending
 
 **Money is integer minor units.** Every amount is stored as cents/won in `Decimal`-computed conversions. No floats touch a policy comparison.

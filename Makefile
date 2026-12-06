@@ -1,8 +1,9 @@
-.PHONY: help install test run web parity publish demo
+.PHONY: help install test run web parity publish demo check
 
 help:
 	@echo "install   install backend dependencies"
 	@echo "test      run the pytest suite (174 tests)"
+	@echo "check     lint + tests"
 	@echo "run       start the API + dashboard on :8000"
 	@echo "parity    verify the browser mirror against the Python engine"
 	@echo "publish   copy web/ to docs/ for GitHub Pages"
@@ -10,6 +11,10 @@ help:
 
 install:
 	cd backend && python3 -m pip install -r requirements.txt
+
+check:
+	python3 -m ruff check backend scripts
+	cd backend && python3 -m pytest
 
 test:
 	cd backend && python3 -m pytest
