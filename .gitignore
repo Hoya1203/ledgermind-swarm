@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+var/
+audit-logs/
+.DS_Store
+backend/.coverage
+backend/htmlcov/

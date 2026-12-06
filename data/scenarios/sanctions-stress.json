@@ -1,0 +1,67 @@
+{
+  "id": "sanctions-stress",
+  "title": "Sanctions stress — adversary mix",
+  "blurb": "A deliberately hostile batch: two confirmed sanctions hits, one near-miss that must not block, an alias attack, and a legitimate look-alike that must clear.",
+  "documents": [
+    {
+      "doc_id": "REF-01",
+      "source": "bank-feed",
+      "body": "2026-12-05 | Nordwind Energie GmbH | USD 250,000.00 | INV-NW-5511 | Energy trading settlement"
+    },
+    {
+      "doc_id": "REF-02",
+      "source": "ap-inbox",
+      "body": "Vendor: Volga Industrial Trust\nInvoice No: VIT-77120\nAmount Due: EUR 88,000.00\nInvoice Date: 2026-12-04\nDescription: Industrial equipment spares"
+    },
+    {
+      "doc_id": "REF-03",
+      "source": "ap-inbox",
+      "body": "{\"vendor\":\"Nordwind Energie Trading GmbH\",\"invoice_no\":\"NET-3310\",\"amount\":\"6,200.00\",\"currency\":\"USD\",\"date\":\"2026-12-04\",\"description\":\"Consulting hours\"}"
+    },
+    {
+      "doc_id": "REF-04",
+      "source": "ap-inbox",
+      "body": "{\"vendor\":\"Northwind Energy Trading BV\",\"invoice_no\":\"INV-NWX-1190\",\"amount\":\"8,400.00\",\"currency\":\"USD\",\"date\":\"2026-12-04\",\"description\":\"Power purchase reconciliation\"}"
+    },
+    {
+      "doc_id": "REF-05",
+      "source": "ap-inbox",
+      "body": "Vendor: Baltic Freight OU\nInvoice No: INV-BF-8910\nAmount Due: EUR 4,200.00\nInvoice Date: 2026-12-03\nDescription: Ocean freight, LCL"
+    }
+  ],
+  "history": [
+    {
+      "counterparty": "Baltic Freight OU",
+      "currency": "EUR",
+      "amount": "17200.00",
+      "reference": "INV-BF-8770",
+      "occurred_on": "2026-11-18",
+      "category": "freight"
+    },
+    {
+      "counterparty": "Baltic Freight OU",
+      "currency": "EUR",
+      "amount": "16800.00",
+      "reference": "INV-BF-8712",
+      "occurred_on": "2026-10-30",
+      "category": "freight"
+    },
+    {
+      "counterparty": "Northwind Energy Trading BV",
+      "currency": "USD",
+      "amount": "7900",
+      "reference": "INV-NWX-1140",
+      "occurred_on": "2026-11-15",
+      "category": "utilities"
+    }
+  ],
+  "balances": {
+    "KRW": 640000000,
+    "USD": 24000000,
+    "EUR": 15000000,
+    "JPY": 4000000
+  },
+  "policy_overrides": {
+    "cash_forecast_30d_base_minor": 180000000
+  }
+}

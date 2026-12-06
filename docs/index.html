@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LedgerMind Swarm — Autonomous Treasury Operations</title>
+  <meta name="description" content="Four-agent treasury and risk operations console. Deterministic guardrails first, model advisory second." />
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./assets/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="18" height="18"><path d="M3 5h7v14H3zM14 5h7v8h-7zM14 16h7v3h-7z" fill="currentColor"/></svg>
+      </span>
+      <span class="brand-name">LedgerMind</span>
+      <span class="brand-tail">Swarm</span>
+      <span class="tag">treasury ops</span>
+    </div>
+    <div class="topbar-meta">
+      <span>v1.0.0</span>
+      <span class="sep">/</span>
+      <span>policy <b id="policyVersion">—</b></span>
+      <span class="sep">/</span>
+      <span class="mono dim" id="policyDigest">sha256:—</span>
+    </div>
+    <div class="topbar-actions">
+      <div class="seg" id="modeSwitch" role="group" aria-label="Model advisory mode">
+        <button data-mode="offline" class="on">Offline engine</button>
+        <button data-mode="live">Live LLM</button>
+      </div>
+      <button id="themeToggle" class="icon-btn" aria-label="Toggle colour theme" title="Toggle theme (t)">◐</button>
+      <button id="runBtn" class="primary" title="Run the pipeline (r)">Run batch</button>
+    </div>
+  </header>
+
+  <main class="shell">
+    <aside class="rail">
+      <section class="rail-block">
+        <div class="block-head"><h2>Batch</h2><span class="hint">3 scenarios</span></div>
+        <div id="scenarioList" class="scenario-list"></div>
+        <div id="batchSummary" class="batch-summary"></div>
+      </section>
+
+      <section class="rail-block">
+        <div class="block-head"><h2>Policy</h2><span class="hint" id="policyHint">bound</span></div>
+        <dl id="policyList" class="kv"></dl>
+      </section>
+
+      <section class="rail-block">
+        <div class="block-head"><h2>Model advisory</h2><span class="hint" id="advisoryHint">deterministic</span></div>
+        <div id="advisoryPanel" class="advisory"></div>
+      </section>
+    </aside>
+
+    <section class="workspace">
+      <div class="kpis" id="kpis"></div>
+      <div class="pipeline-wrap">
+        <div class="section-head">
+          <h3>Pipeline</h3>
+          <span class="legend">
+            <i class="dot ok"></i>ok
+            <i class="dot warn"></i>degraded
+            <i class="dot run"></i>running
+            <i class="dot idle"></i>pending
+          </span>
+        </div>
+        <div id="pipeline" class="pipeline"></div>
+      </div>
+
+      <div class="board">
+        <nav class="tabs" id="tabs" role="tablist">
+          <button data-tab="events" class="on" role="tab">Event log</button>
+          <button data-tab="findings" role="tab">Findings <span class="count" id="tabFindingsCount">0</span></button>
+          <button data-tab="transactions" role="tab">Transactions</button>
+          <button data-tab="treasury" role="tab">Treasury</button>
+          <button data-tab="audit" role="tab">Audit chain</button>
+        </nav>
+        <div class="board-actions">
+          <button id="exportBtn" class="ghost" disabled>Export run JSON</button>
+        </div>
+        <div id="tabBody" class="tab-body"></div>
+      </div>
+    </section>
+
+    <aside class="inspector">
+      <section class="inspector-block queue">
+        <div class="block-head">
+          <h2>Decision queue</h2>
+          <span class="hint" id="queueHint">idle</span>
+        </div>
+        <div id="decisionQueue" class="queue-list"></div>
+      </section>
+
+      <section class="inspector-block detail">
+        <div class="block-head"><h2>Inspector</h2><span class="hint" id="detailHint">select an item</span></div>
+        <div id="detail" class="detail-body">
+          <p class="empty">Pick a transaction or finding to see the policy path behind its disposition.</p>
+        </div>
+      </section>
+    </aside>
+  </main>
+
+  <footer class="statusbar">
+    <div class="status-left">
+      <span class="pill" id="runState">idle</span>
+      <span class="mono" id="runId">no run</span>
+      <span class="dim" id="runMeta"></span>
+    </div>
+    <div class="status-right">
+      <span id="parityBadge" class="pill parity">parity —</span>
+      <span class="dim">engine mirror · sha256 chained · no keys required</span>
+      <span class="dim keys">r run · 1–3 scenario · t theme</span>
+    </div>
+  </footer>
+
+  <script type="module" src="./assets/app.js"></script>
+</body>
+</html>

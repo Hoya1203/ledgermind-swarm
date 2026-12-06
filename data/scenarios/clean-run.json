@@ -1,0 +1,73 @@
+{
+  "id": "clean-run",
+  "title": "Routine weekly run",
+  "blurb": "Three small, well-formed invoices from known vendors. The interesting property here is restraint: everything clears straight through.",
+  "documents": [
+    {
+      "doc_id": "CLN-01",
+      "source": "ap-inbox",
+      "body": "{\"vendor\":\"Baltic Freight OU\",\"invoice_no\":\"INV-BF-8902\",\"amount\":\"9,800.00\",\"currency\":\"EUR\",\"date\":\"2026-12-03\",\"description\":\"Ocean freight, single container\"}"
+    },
+    {
+      "doc_id": "CLN-02",
+      "source": "apac-inbox",
+      "body": "date,vendor,amount,currency,invoice_ref,description\n2026-12-04,Sakura Logistics KK,980000,JPY,INV-SK-0930,Last-mile delivery Osaka"
+    },
+    {
+      "doc_id": "CLN-03",
+      "source": "ap-inbox",
+      "body": "Vendor: Northwind Energy Trading BV\nInvoice No: INV-NWX-1201\nAmount Due: USD 3,200.00\nInvoice Date: 2026-12-04\nDescription: Meter reading reconciliation"
+    }
+  ],
+  "history": [
+    {
+      "counterparty": "Baltic Freight OU",
+      "currency": "EUR",
+      "amount": "17200.00",
+      "reference": "INV-BF-8770",
+      "occurred_on": "2026-11-18",
+      "category": "freight"
+    },
+    {
+      "counterparty": "Baltic Freight OU",
+      "currency": "EUR",
+      "amount": "16800.00",
+      "reference": "INV-BF-8712",
+      "occurred_on": "2026-10-30",
+      "category": "freight"
+    },
+    {
+      "counterparty": "Sakura Logistics KK",
+      "currency": "JPY",
+      "amount": "1180000",
+      "reference": "INV-SK-0900",
+      "occurred_on": "2026-11-20",
+      "category": "freight"
+    },
+    {
+      "counterparty": "Sakura Logistics KK",
+      "currency": "JPY",
+      "amount": "1320000",
+      "reference": "INV-SK-0884",
+      "occurred_on": "2026-11-06",
+      "category": "freight"
+    },
+    {
+      "counterparty": "Northwind Energy Trading BV",
+      "currency": "USD",
+      "amount": "7900",
+      "reference": "INV-NWX-1140",
+      "occurred_on": "2026-11-15",
+      "category": "utilities"
+    }
+  ],
+  "balances": {
+    "KRW": 512000000,
+    "USD": 21000000,
+    "EUR": 12400000,
+    "JPY": 7200000
+  },
+  "policy_overrides": {
+    "cash_forecast_30d_base_minor": 310000000
+  }
+}

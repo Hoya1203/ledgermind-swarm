@@ -1,0 +1,183 @@
+{
+  "id": "quarter-close",
+  "title": "Q4 close — EU / APAC payables",
+  "blurb": "Eleven live items across four currencies, including a re-submitted invoice, a sanctions hit, a new vendor above limit, and two documents that must be quarantined.",
+  "documents": [
+    {
+      "doc_id": "DOC-101",
+      "source": "ap-inbox",
+      "body": "{\"vendor\":\"Baltic Freight OU\",\"invoice_no\":\"INV-BF-8841\",\"amount\":\"16,400.00\",\"currency\":\"EUR\",\"date\":\"2026-12-04\",\"description\":\"Ocean freight Busan-Rotterdam, 2 x 40ft containers\"}"
+    },
+    {
+      "doc_id": "DOC-102",
+      "source": "ap-inbox",
+      "body": "SUPPLIER: Aster Cloud Systems Inc\nInvoice No: INV-7781\nTotal Due: USD 12,480.00\nInvoice Date: 2026-12-03\nMemo: Cloud platform subscription, November 2026 usage"
+    },
+    {
+      "doc_id": "DOC-103",
+      "source": "ap-inbox",
+      "body": "Vendor: Helios Components GmbH\nInvoice #: INV-HEL-2291\nAmount Due: EUR 148,900.00\nInvoice Date: 2026-12-05\nDescription: Precision connectors, Q1 pre-production batch"
+    },
+    {
+      "doc_id": "DOC-104",
+      "source": "bank-feed",
+      "body": "2026-12-05 | Nordwind Energie GmbH | USD 92,000.00 | INV-NW-4410 | Energy trading settlement"
+    },
+    {
+      "doc_id": "DOC-105",
+      "source": "apac-inbox",
+      "body": "date,vendor,amount,currency,invoice_ref,description\n2026-12-06,Sakura Logistics KK,1240000,JPY,INV-SK-0921,Last-mile delivery Tokyo hub"
+    },
+    {
+      "doc_id": "DOC-106",
+      "source": "apac-inbox",
+      "body": "date,vendor,amount,currency,invoice_ref,description\n2026-12-02,Kestrel Analytics Ltd,8950,GBP,KA-3310,Market data licence - analytics\n2026-12-04,Kestrel Analytics Ltd,8950,GBP,KA-3311,Market data licence - analytics\n2026-12-05,Kestrel Analytics Ltd,8950,GBP,KA-3312,Market data licence - analytics"
+    },
+    {
+      "doc_id": "DOC-107",
+      "source": "ap-inbox",
+      "body": "Supplier: Orion Metals SARL\nReference: INV-OR-7712\nAmount: EUR 86,400.00\nValue Date: 2026-12-08\nDescription: Aluminium billet, 24t - raw material"
+    },
+    {
+      "doc_id": "DOC-108",
+      "source": "ap-inbox",
+      "body": "{\"vendor\":\"Northwind Energy Trading BV\",\"invoice_no\":\"INV-NWX-1180\",\"amount\":\"8,400.00\",\"currency\":\"USD\",\"date\":\"2026-12-04\",\"description\":\"Power purchase reconciliation\"}"
+    },
+    {
+      "doc_id": "DOC-109",
+      "source": "scan-ocr",
+      "body": "PAYMENT CONFIRMATION\nAmount: USD 6,750.00\nDate: 2026-12-03\nBeneficiary details redacted pending KYC review"
+    },
+    {
+      "doc_id": "DOC-110",
+      "source": "bank-feed",
+      "body": "Batch control total: see attached statement. Hold until tape is reconciled."
+    },
+    {
+      "doc_id": "DOC-111",
+      "source": "ap-inbox",
+      "body": "{\"vendor\": \"Broken Record GmbH\", \"amount\": "
+    },
+    {
+      "doc_id": "DOC-112",
+      "source": "bank-feed",
+      "body": "{\"vendor\":\"Meridian Capital Pte Ltd\",\"reference\":\"RF-2026-88\",\"amount\":\"45,000.00\",\"currency\":\"USD\",\"date\":\"2026-12-03\",\"description\":\"Refund of Q3 overpayment\"}"
+    }
+  ],
+  "history": [
+    {
+      "counterparty": "Baltic Freight OU",
+      "currency": "EUR",
+      "amount": "17200.00",
+      "reference": "INV-BF-8770",
+      "occurred_on": "2026-11-18",
+      "category": "freight"
+    },
+    {
+      "counterparty": "Baltic Freight OU",
+      "currency": "EUR",
+      "amount": "16800.00",
+      "reference": "INV-BF-8712",
+      "occurred_on": "2026-10-30",
+      "category": "freight"
+    },
+    {
+      "counterparty": "Baltic Freight OU",
+      "currency": "EUR",
+      "amount": "19100.00",
+      "reference": "INV-BF-8666",
+      "occurred_on": "2026-10-12",
+      "category": "freight"
+    },
+    {
+      "counterparty": "Baltic Freight OU",
+      "currency": "EUR",
+      "amount": "17650.00",
+      "reference": "INV-BF-8590",
+      "occurred_on": "2026-09-28",
+      "category": "freight"
+    },
+    {
+      "counterparty": "Aster Cloud Systems Inc",
+      "currency": "USD",
+      "amount": "12480.00",
+      "reference": "INV-7781",
+      "occurred_on": "2026-12-02",
+      "category": "software"
+    },
+    {
+      "counterparty": "Sakura Logistics KK",
+      "currency": "JPY",
+      "amount": "1180000",
+      "reference": "INV-SK-0900",
+      "occurred_on": "2026-11-20",
+      "category": "freight"
+    },
+    {
+      "counterparty": "Sakura Logistics KK",
+      "currency": "JPY",
+      "amount": "1320000",
+      "reference": "INV-SK-0884",
+      "occurred_on": "2026-11-06",
+      "category": "freight"
+    },
+    {
+      "counterparty": "Sakura Logistics KK",
+      "currency": "JPY",
+      "amount": "1150000",
+      "reference": "INV-SK-0861",
+      "occurred_on": "2026-10-23",
+      "category": "freight"
+    },
+    {
+      "counterparty": "Orion Metals SARL",
+      "currency": "EUR",
+      "amount": "79500.00",
+      "reference": "INV-OR-7690",
+      "occurred_on": "2026-11-11",
+      "category": "materials"
+    },
+    {
+      "counterparty": "Orion Metals SARL",
+      "currency": "EUR",
+      "amount": "91200.00",
+      "reference": "INV-OR-7651",
+      "occurred_on": "2026-10-20",
+      "category": "materials"
+    },
+    {
+      "counterparty": "Kestrel Analytics Ltd",
+      "currency": "GBP",
+      "amount": "7400",
+      "reference": "KA-3290",
+      "occurred_on": "2026-11-25",
+      "category": "professional_services"
+    },
+    {
+      "counterparty": "Kestrel Analytics Ltd",
+      "currency": "GBP",
+      "amount": "6900",
+      "reference": "KA-3275",
+      "occurred_on": "2026-11-10",
+      "category": "professional_services"
+    },
+    {
+      "counterparty": "Northwind Energy Trading BV",
+      "currency": "USD",
+      "amount": "7900",
+      "reference": "INV-NWX-1140",
+      "occurred_on": "2026-11-15",
+      "category": "utilities"
+    }
+  ],
+  "balances": {
+    "KRW": 412000000,
+    "USD": 16840000,
+    "EUR": 9230000,
+    "JPY": 5800000,
+    "GBP": 1200000
+  },
+  "policy_overrides": {
+    "cash_forecast_30d_base_minor": 540000000
+  }
+}
