@@ -659,7 +659,7 @@ export class AuditChain {
     const ts = new Date().toISOString();
     const payloadHash = sha256(JSON.stringify(payload));
     const hash = sha256([seq, ts, this.runId, type, actor, payloadHash, prevHash].join("|"));
-    const record = { seq, ts, type, actor, payload, payloadHash, prevHash, hash };
+    const record = { seq, ts, runId: this.runId, type, actor, payload, payloadHash, prevHash, hash };
     this.records.push(record);
     return record;
   }
