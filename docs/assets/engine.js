@@ -899,7 +899,7 @@ export class LedgerEngine {
 
   auditStage(ctx) {
     const stage = this.stageStart(ctx, "audit");
-    const checkpoint = { run_id: ctx.runId, records: ctx.audit.records.length, merkle_root: ctx.audit.merkleRoot(), head_hash: ctx.audit.records.at(-1)?.hash || "0".repeat(64) };
+    const checkpoint = { run_id: ctx.runId, records: ctx.audit.records.length, merkle_root: ctx.audit.merkleRoot(), head_hash: ctx.audit.records.length ? ctx.audit.records[ctx.audit.records.length - 1].hash : "0".repeat(64) };
     ctx.audit.append("run.attestation", "audit-agent", { ...checkpoint, input_digest: ctx.inputDigest, summary: ctx.summary });
     this.emit(ctx, "audit", "stage.completed", `Attested ${checkpoint.records} records · merkle ${checkpoint.merkle_root.slice(0, 12)}…`, "info", checkpoint);
     this.stageEnd(ctx, stage, "ok", `${checkpoint.records} records`);
