@@ -10,3 +10,6 @@ audit-logs/
 .DS_Store
 backend/.coverage
 backend/htmlcov/
+.demo-build/
+demo_frames/
+dist/
