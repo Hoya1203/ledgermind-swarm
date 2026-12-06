@@ -620,25 +620,13 @@ def build(args) -> None:
     if dashboard.exists():
         scenes.append(
             Scene("dashboard",
-                  "Here is the live console. The quarter close batch brings twelve documents in four "
-                  "currencies. Two are quarantined instead of guessed at. The guard pass raises "
-                  "nineteen findings, including a sanctions match and a re-submitted invoice, both "
-                  "hard blocks.",
-                  "quarter-close · 12 documents · 4 currencies", scene_dashboard(
-                      dashboard, "the same run, in the browser · no API key"), 0.5)
+                  "Here is the live console, same engine, in the browser. Twelve documents, four "
+                  "currencies, two quarantined instead of guessed. Four releases, one hold, five "
+                  "escalations, two hard blocks, and a euro forward for the currency shortfall.",
+                  "the same run in the browser · no API key", scene_dashboard(
+                      dashboard, "live dashboard · /api/runs/{id} in the browser"), 0.5)
         )
-    findings = screens / "findings.png"
-    if findings.exists():
-        scenes.append(
-            Scene("findings",
-                  "Every item lands on a defensible disposition: four straight through releases, one "
-                  "document hold, five escalations with named approvers, two blocks. Treasury projects "
-                  "a funding gap, sweeps surplus currency, and proposes a euro forward.",
-                  "approve 4 · hold 1 · escalate 5 · block 2", scene_dashboard(
-                      findings, "dispositions and the policy path behind each one"), 0.5)
-        )
-
-    if not dashboard.exists():
+    else:
         scenes.append(
             Scene("report",
                   "The quarter-close batch: twelve documents, four currencies, two quarantined "
